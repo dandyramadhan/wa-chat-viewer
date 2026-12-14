@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Data chat & media lokal (Privasi)
+wa_viewer.db
+storage/
+
+# OS & editor files
+.env
+.DS_Store
+Thumbs.db
+.vscode/
